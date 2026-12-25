@@ -1,0 +1,12 @@
+build/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.flet/
+.pytest_cache/
+.DS_Store
+*.apk
+*.aab
+*.zip

@@ -1,0 +1,34 @@
+[project]
+name = "sesli_kitap"
+version = "1.0.0"
+description = "E-kitap ve belgeleri Turkce/Ingilizce dogal sesli kitaba (.mp3) ceviren Android uygulamasi."
+requires-python = ">=3.12"
+dependencies = [
+    "flet==1.2.0",
+    "flet-audio==1.2.0",
+    "edge-tts>=7.4.2",
+    "pypdf>=7.4.2",
+]
+
+[tool.flet]
+org = "com.kisisel.seslikitap"
+product = "Sesli Kitap Stüdyosu"
+company = "Kisisel Sesli Kitap"
+artifact = "sesli_kitap"
+icon_background = "#1E1B4B"
+build_number = 1
+
+[tool.flet.app]
+path = "src"
+module = "main"
+
+[tool.flet.android]
+min_sdk_version = 24
+target_sdk_version = 35
+legacy_packaging = true
+adaptive_icon_background = "#1E1B4B"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
+"android.permission.WAKE_LOCK" = true
+"android.permission.ACCESS_NETWORK_STATE" = true

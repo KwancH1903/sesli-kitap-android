@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Kulaklık kemeri -->
+  <path d="M108 268 C108 156, 174 88, 256 88 C338 88, 404 156, 404 268" stroke="#818CF8" stroke-width="28" stroke-linecap="round"/>
+  <!-- Sol kulaklık pedi -->
+  <rect x="76" y="238" width="54" height="108" rx="24" fill="#818CF8"/>
+  <rect x="114" y="250" width="22" height="84" rx="11" fill="#F59E0B"/>
+  <!-- Sağ kulaklık pedi -->
+  <rect x="382" y="238" width="54" height="108" rx="24" fill="#818CF8"/>
+  <rect x="376" y="250" width="22" height="84" rx="11" fill="#F59E0B"/>
+
+  <!-- Ses dalgası (kitabın üstünde) -->
+  <line x1="208" y1="202" x2="208" y2="238" stroke="#F59E0B" stroke-width="14" stroke-linecap="round"/>
+  <line x1="232" y1="180" x2="232" y2="254" stroke="#F59E0B" stroke-width="14" stroke-linecap="round"/>
+  <line x1="256" y1="164" x2="256" y2="262" stroke="#E0E7FF" stroke-width="14" stroke-linecap="round"/>
+  <line x1="280" y1="180" x2="280" y2="254" stroke="#F59E0B" stroke-width="14" stroke-linecap="round"/>
+  <line x1="304" y1="202" x2="304" y2="238" stroke="#F59E0B" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Açık kitap sol sayfa -->
+  <path d="M150 286 C188 274, 224 278, 256 300 L256 410 C224 390, 188 386, 150 398 Z" fill="#E0E7FF"/>
+  <!-- Açık kitap sağ sayfa -->
+  <path d="M362 286 C324 274, 288 278, 256 300 L256 410 C288 390, 324 386, 362 398 Z" fill="#C7D2FE"/>
+  <!-- Kitap sırt çizgisi -->
+  <path d="M256 300 L256 414" stroke="#818CF8" stroke-width="10" stroke-linecap="round"/>
+  <!-- Alt kapak vurgusu -->
+  <path d="M138 408 C184 394, 222 398, 256 418 C290 398, 328 394, 374 408" stroke="#F59E0B" stroke-width="12" stroke-linecap="round" fill="none"/>
+</svg>
